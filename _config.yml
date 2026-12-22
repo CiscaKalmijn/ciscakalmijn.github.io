@@ -33,6 +33,8 @@ nav_pages:
     location: research
   - name: Talks & conferences
     location: talks-conferences
+  - name: Outreach
+    location: outreach
   - name: Blog
     location: blog
 

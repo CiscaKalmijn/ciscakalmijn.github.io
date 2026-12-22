@@ -1,0 +1,44 @@
+- name: Onderzoeker in de klas (Researcher in the class room)
+  id: onderzoekinklas
+  website: https://www.wetenschapdeklasin.nl/onderzoeker-in-de-klas/
+  start_date: 2026-09-16
+  role: contributed
+  # attended / contributed / organised
+  location: Radboud Universiteit Nijmegen and het Talent, Nijmegen (primary school)
+  description: In a course at Radboud University, I was guided in making a lesson to present at primary school for children around 10 years old. I prepared and taught a lesson Entropy and chaos and taught this twice at the school ''het Talent'' in Nijmegen.
+- name: Workshop Science Communication
+  id: workshopRadboud
+  start_date: 2026-11-03
+  role: attended
+  location: Radboud Universiteit Nijmegen
+- name: Weekend van de Wetenschap (Science Weekend)
+  id: weekendvandewetenschap26
+  website: https://weekendvandewetenschap.nl/activiteiten/2026/winnen-met-wiskunde/
+  start_date: 2026-10-03
+  location: Radboud Universiteit Nijmegen
+  role: contributed
+  description: "At this yearly event universities and research institutes throughout the Netherlands open their doors to the public, organising events tailored to children. For the mathematics department, I was involved with a stand with ''experiments'' for the children, including the Monty hall problem (see my post about the vierdaagse feesten), the traveling salesman problem and Eulers 7 bridges problem. Beside the children puzzling and playing, we introduce one or two basic mathematical notions that tell us something about how to more cleverly solve it, hence the name: Winnen met Wiskunde (Winning with Mathematics)."
+- name: Weekend van de Wetenschap (Science Weekend)
+  id: weekendvandewetenschap26Copy
+  website: https://weekendvandewetenschap.nl/activiteiten/2026/winnen-met-wiskunde/
+  start_date: 2026-10-03
+  location: Radboud Universiteit Nijmegen
+  role: organised
+- name: Kidsplein (Childrens square)
+  id: kidsplein
+  start_date: 2026-07-18
+  location: Nijmegen
+  role: organised
+- name: Kidsplein (Childrens square)
+  id: kidspleinCopy
+  start_date: 2026-07-18
+  location: Nijmegen
+  role: contributed
+  description: Each year Nijmegen hosts a mayor walking event called the ''Nijmeegse vierdaagse'' and around this events are organised throughout the city. From the university there was the kidsplein (childrens square) where scientists give demonstrations and do small experiments with children. For the mathematics department, I was involved with a stand called ''Winnen met Wiskunde'' (winning wth mathematics) where ''experiments'' for the children were taylored at problems and games where mathematical knowledge gives you an advantage. including the Monty hall problem (see my blog post for an explanation), Eulers 7 bridges problem and Penrose tillings. 
+- name: Imaginary
+  id: imaginary
+  website: https://www.imaginarymaths.nl
+  start_date: 2022-10-04
+  location: Universiteit Nijmegen
+  role: contributed
+  description:  Imaginary was a traveling exhibition organised by the Dutch Platform for Mathematics, which set up at Utrecht University. I gave guided tours for (parts of) high school classes and other groups. Besides, I helped at the exhibition during Weekend van de Wetenschap.

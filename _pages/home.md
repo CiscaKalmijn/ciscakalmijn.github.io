@@ -9,7 +9,7 @@ permalink: /
 
 ### Welcome!
 
-This is the lander of my personal webpage. Here, you can find information about my research, publications, and talks and conferences. Moreover, I (try to) keep up with a blog.
+This is the lander of my personal webpage. Here, you can find information about my research, publications, talks and conferences and outreach activities. Moreover, I (try to) keep up with a blog.
 
 ### About me
 
